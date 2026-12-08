@@ -1,0 +1,23 @@
+{
+  "name": "lab7-inventory",
+  "version": "1.0.0",
+  "description": "Inventory management web service",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+  "start": "node src/server.js",
+  "dev": "nodemon --inspect=0.0.0.0:9229 src/server.js"
+},
+  "dependencies": {
+    "commander": "^14.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.0.0",
+    "multer": "^2.0.0",
+    "pg": "^8.13.0",
+    "swagger-ui-express": "^5.0.0",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
